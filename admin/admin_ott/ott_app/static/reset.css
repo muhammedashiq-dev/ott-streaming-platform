@@ -1,0 +1,25 @@
+body{
+    margin:0;
+    padding:0;
+}
+div.page-wrapper{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+div.reset-card{
+    width:100%;
+    max-width: 500px;
+    padding:20px;
+    min-height: 60vh;
+    margin-top: 80px;
+}
+h1{
+    text-align: center;
+}
+.reset-bn{
+    width: 100%;
+    margin-top: 20px;
+}

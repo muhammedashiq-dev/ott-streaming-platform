@@ -1,0 +1,19 @@
+td, th{
+    vertical-align: middle !important;
+    text-align: center;
+}
+td{
+    padding: 10px;
+}
+img{
+    max-width: 150px;
+    height: 150px;
+}
+.action-btns{
+    display: flex;
+    justify-content: center;
+    gap:5px; 
+}
+.movie{
+    text-align: center;
+}

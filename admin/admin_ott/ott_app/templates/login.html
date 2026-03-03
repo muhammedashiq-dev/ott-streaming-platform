@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+        {% load static %}
+        <link rel="stylesheet" type="text/css" href="{% static 'login.css' %}">
+        <title>Login Page</title>
+</head>
+<body class="bg-light">
+	<div class="page-wrapper container">
+        <div class="login-card card bg-dark ">
+                <div class="card-title" style="margin-bottom: 0;"><h1 class="head display-4 text-info">Admin Login</h1></div>
+                <div class="card-body text-white">
+                    <form method="post">
+                        {% csrf_token %}
+                        {% if error %}
+                        <div class="alert alert-danger text-center">
+                            {{error}}
+                        </div>
+                        {% endif %}
+                          <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" name="email">
+                        </div>
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" class="form-control" placeholder="Enter your password" name="password">
+                        </div>
+                        <a href="" class="card-link">Forgot password</a><br>
+                        <button class="login-bn btn btn-info" type="submit">Login</button>
+                    </form>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
